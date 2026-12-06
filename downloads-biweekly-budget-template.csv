@@ -1,0 +1,24 @@
+Section,Bill / item,Amount,Due date,Paycheck A,Paycheck B,Notes
+Bills,Rent or mortgage,,,,
+Bills,Car payment,,,,
+Bills,Minimum debt payment,,,,
+Bills,Insurance,,,,
+Bills,Phone,,,,
+Bills,Internet,,,,
+Bills,Electric,,,,
+Bills,Water,,,,
+Bills,Groceries (variable),,,,
+Bills,Fuel (variable),,,,
+Per-paycheck plan,Paycheck amount,,,,
+Per-paycheck plan,Total committed,,,,
+Per-paycheck plan,Left over,,,,
+Non-monthly,Car insurance (6-month),,,,Annual amount divided by 26
+Non-monthly,Registration and inspection,,,,Annual amount divided by 26
+Non-monthly,Holidays and gifts,,,,Annual amount divided by 26
+Non-monthly,Car maintenance and tyres,,,,Annual amount divided by 26
+Non-monthly,Medical copays,,,,Annual amount divided by 26
+Non-monthly,Back-to-school,,,,Annual amount divided by 26
+Non-monthly,Subscriptions (annual),,,,Annual amount divided by 26
+Sinking funds,Target amount,,,,
+Sinking funds,Current balance,,,,
+Sinking funds,Per-paycheck transfer,,,,
