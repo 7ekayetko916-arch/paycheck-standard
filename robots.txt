@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://7ekayetko916-arch.github.io/paycheck-standard/sitemap.xml
